@@ -1,76 +1,58 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,100:0A0E14&height=120&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:B91C1C,100:050505&height=220&section=header&text=STARK%20INDUSTRIES&fontSize=55&fontColor=D4AF37&fontAlignY=38&desc=ENGINEERING%20DIVISION%20//%20FULL%20STACK%20%26%20AI%20R%26D&descAlignY=58&descSize=18&descColor=00E5FF&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=2800&pause=1000&color=5EE6D0&center=true&vCenter=true&width=680&lines=Yubaraj+Chanda;Aspiring+AI+%26+Full+Stack+Developer;Building+meaningful+software;Exploring+scalable+architectures;Solving+engineering+problems;Turning+ideas+into+products" alt="Typing SVG" />
+<br/>
 
-<p>
-<img src="https://img.shields.io/badge/CSE_CORE-Narula_Institute_of_Technology-0A0E14?style=for-the-badge&labelColor=0A0E14&color=12161F&logoColor=5EE6D0"/>
-<img src="https://img.shields.io/badge/West_Bengal-India-0A0E14?style=for-the-badge&labelColor=0A0E14&color=12161F&logoColor=A892FF"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&height=60&lines=YUBARAJ+CHANDA;ENGINEERING+THE+FUTURE%2C+ONE+LINE+AT+A+TIME.;SYSTEM+STATUS%3A+ONLINE" alt="Typing SVG" />
 
-<p>
-<a href="https://github.com/codewithyuvi06"><img src="https://img.shields.io/badge/GitHub-12161F?style=for-the-badge&logo=github&logoColor=5EE6D0"/></a>
-<a href="https://www.linkedin.com/in/yubaraj-chanda-02571837b"><img src="https://img.shields.io/badge/LinkedIn-12161F?style=for-the-badge&logo=linkedin&logoColor=A892FF"/></a>
-</p>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/J.A.R.V.I.S.-ONLINE-00E5FF?style=for-the-badge&labelColor=050505" />
+<img src="https://img.shields.io/badge/CLEARANCE-ENGINEER-D4AF37?style=for-the-badge&labelColor=050505" />
+<img src="https://img.shields.io/badge/LOCATION-WEST%20BENGAL%2C%20INDIA-B91C1C?style=for-the-badge&labelColor=050505" />
 
 </div>
 
 <br/>
 
-```ansi
-┌──────────────────────────────────────────────────────────────┐
-│  ~/yubaraj  main                                              │
-│                                                                 │
-│  $ whoami                                                      │
-│  > CSE core student, building full stack products end to end   │
-│                                                                 │
-│  $ philosophy --print                                          │
-│  > "Simple to read, honest about trade-offs, built to be used." │
-│                                                                 │
-│  $ status                                                       │
-│  > learning: DSA · system design · AI/ML                       │
-└──────────────────────────────────────────────────────────────┘
-```
+> ### `>_ "Good evening. Systems nominal. Welcome back, sir — all engineering modules have been loaded."`
+> **— J.A.R.V.I.S.**
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
+<div align="center">
 
-## ⌁ About
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:B91C1C,50:D4AF37,100:00E5FF&height=3&width=100%)
 
-<table>
+</div>
+
+<br/>
+
+## `[ J.A.R.V.I.S. // SYSTEM DIAGNOSTICS ]`
+
+<table align="center">
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
-I'm a Computer Science undergraduate concentrating on full stack and
-AI-driven development. I care less about collecting frameworks and more
-about understanding *why* a system is shaped the way it is — then building
-things that hold up once real people use them.
-
-Most of my time splits across three layers: the interfaces people touch,
-the backend architecture underneath, and the algorithmic fundamentals
-that make both of those decisions defensible.
-
-Every project I ship is a small exercise in engineering judgment — what
-to build, what to leave out, and how to leave the codebase clearer than
-I found it.
+```ini
+[DEVELOPER_PROFILE]
+NAME        = Yubaraj Chanda
+DESIGNATION = Aspiring AI & Full Stack Developer
+LOCATION    = West Bengal, India
+STATUS      = ACTIVELY BUILDING
+MODE        = LEARNING + SHIPPING
+```
 
 </td>
-<td width="45%" valign="top">
+<td width="50%" valign="top">
 
-```js
-const yubaraj = {
-  role: "Aspiring AI & Full Stack Developer",
-  stack: ["React", "Node.js", "MongoDB", "TypeScript"],
-  currentlyLearning: [
-    "Data Structures & Algorithms",
-    "System Design",
-    "AI / ML foundations",
-  ],
-  focus: "scalable, maintainable software",
-  status: "shipping & iterating",
-};
+```ini
+[CURRENT_FOCUS]
+INTERESTS   = Full-Stack Systems, AI/ML
+EXPLORING   = TypeScript, AI Integrations
+BUILDING    = DevFlow, GPTpress, BaatChit
+OBJECTIVE   = System Architecture Mastery
 ```
 
 </td>
@@ -79,57 +61,112 @@ const yubaraj = {
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
+<div align="center">
 
-## ⌁ Technical Arsenal
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:D4AF37,100:B91C1C&height=3&width=100%)
 
-**Frontend**
+</div>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind&theme=dark" />
+## `[ ABOUT // THE ENGINEER ]`
 
-**Backend & Data**
+I build full-stack systems end to end — from interface to server to database — with a focus on clean architecture and software that actually solves something. My current trajectory runs through AI and machine learning, where I'm learning to fuse intelligent systems into practical, production-shaped applications.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,py,c,cpp&theme=dark" />
-
-**Tooling**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+I care about **how systems are designed**, not just how they look. Scalability, clarity, and maintainability guide every project I take on, and I'm continually expanding into deeper system design and modern engineering practice.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
+<div align="center">
 
-## ⌁ Featured Engineering Projects
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:B91C1C,50:D4AF37,100:00E5FF&height=3&width=100%)
+
+</div>
+
+## `[ TECHNOLOGY ARMOURY ]`
+
+<div align="center">
+
+**// REPULSOR CORE — FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind" />
+
+<br/><br/>
+
+**// ARC REACTOR — BACKEND**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://img.shields.io/badge/REST_APIs-050505?style=for-the-badge&logo=fastapi&logoColor=00E5FF" />
+
+<br/><br/>
+
+**// CORE PLATING — PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp" />
+
+<br/><br/>
+
+**// DATA VAULT — DATABASE**
+
+<img src="https://skillicons.dev/icons?i=mongodb" />
+
+<br/><br/>
+
+**// WORKSHOP — TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:D4AF37,100:B91C1C&height=3&width=100%)
+
+</div>
+
+## `[ STARK ENGINEERING LAB // ACTIVE PROJECTS ]`
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ⬡ DEVFLOW
+### `PROJECT // DEVFLOW`
+**CLASSIFICATION:** Developer Platform
 
-A developer-focused collaboration and management platform, built to
-streamline how engineering teams track work and coordinate projects.
+A developer-focused platform built with a React frontend and a Node.js backend.
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb&theme=dark" />
+<img src="https://img.shields.io/badge/React-050505?style=flat-square&logo=react&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/Node.js-050505?style=flat-square&logo=node.js&logoColor=D4AF37" />
 
-<a href="https://github.com/codewithyuvi06"><img src="https://img.shields.io/badge/Repository-12161F?style=for-the-badge&logo=github&logoColor=5EE6D0"/></a>
+**DEMO:** [devflow-kc5y.vercel.app](https://devflow-kc5y.vercel.app/)
+**REPO:** `[ REPOSITORY LINK PENDING ]`
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ⬡ GPTpress
+### `PROJECT // GPTPRESS`
+**CLASSIFICATION:** Document Conversion Utility
 
-A web application that converts shared ChatGPT conversation links into
-clean, professionally formatted PDF documents.
+Converts ChatGPT conversations into beautifully formatted PDF documents.
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express&theme=dark" />
+<img src="https://img.shields.io/badge/PDF_Engine-050505?style=flat-square&logo=adobeacrobatreader&logoColor=B91C1C" />
+<img src="https://img.shields.io/badge/Web_App-050505?style=flat-square&logo=vercel&logoColor=D4AF37" />
 
-<a href="https://gptpress.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-12161F?style=for-the-badge&logo=vercel&logoColor=A892FF"/></a>
-<a href="https://github.com/codewithyuvi06"><img src="https://img.shields.io/badge/Repository-12161F?style=for-the-badge&logo=github&logoColor=5EE6D0"/></a>
+**DEMO:** [gptpress.vercel.app](https://gptpress.vercel.app/)
+**REPO:** `[ REPOSITORY LINK PENDING ]`
+
+</td>
+<td width="33%" valign="top">
+
+### `PROJECT // BAATCHIT`
+**CLASSIFICATION:** Real-Time Comms Module
+
+A real-time messaging application.
+
+<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-B91C1C?style=flat-square&labelColor=050505" />
+
+**DEMO:** `[ PENDING DEPLOYMENT ]`
+**REPO:** `[ REPOSITORY LINK PENDING ]`
 
 </td>
 </tr>
@@ -137,70 +174,61 @@ clean, professionally formatted PDF documents.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
-
-## ⌁ Current Engineering Focus
-
-<table width="100%">
-<tr>
-<td align="center" width="20%">⚙<br/><sub><b>Full Stack</b><br/>Advanced patterns</sub></td>
-<td align="center" width="20%">🧩<br/><sub><b>DSA</b><br/>Problem solving</sub></td>
-<td align="center" width="20%">🏗<br/><sub><b>System Design</b><br/>Scalable architecture</sub></td>
-<td align="center" width="20%">🧠<br/><sub><b>AI / ML</b><br/>Foundations</sub></td>
-<td align="center" width="20%">🔧<br/><sub><b>Backend</b><br/>Real-world systems</sub></td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
-
-## ⌁ GitHub Analytics Dashboard
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=codewithyuvi06&show_icons=true&theme=dark&hide_border=true&bg_color=0A0E14&title_color=5EE6D0&icon_color=A892FF&text_color=9FA6B2"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithyuvi06&layout=compact&theme=dark&hide_border=true&bg_color=0A0E14&title_color=5EE6D0&text_color=9FA6B2"/>
-
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=codewithyuvi06&theme=dark&hide_border=true&background=0A0E14&ring=5EE6D0&fire=A892FF&currStreakLabel=5EE6D0"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codewithyuvi06&theme=react-dark&bg_color=0A0E14&color=5EE6D0&line=A892FF&point=FFFFFF&hide_border=true"/>
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:B91C1C,50:D4AF37,100:00E5FF&height=3&width=100%)
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
-
-## ⌁ Contribution Snake
+## `[ GITHUB INTELLIGENCE DASHBOARD ]`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/codewithyuvi06/codewithyuvi06/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" />
-
-</div>
-
-> Generated automatically by the GitHub Actions workflow below. It will render
-> once the workflow runs on your repository for the first time (see Setup
-> Instructions).
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=codewithyuvi06&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=D4AF37&icon_color=00E5FF&text_color=8B949E" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithyuvi06&layout=compact&theme=dark&hide_border=true&bg_color=050505&title_color=D4AF37&text_color=8B949E" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B2130,100:1B2130&height=2&section=header"/>
+<img src="https://streak-stats.demolab.com?user=codewithyuvi06&theme=dark&hide_border=true&background=050505&ring=B91C1C&fire=D4AF37&currStreakLabel=00E5FF" />
 
-## ⌁ Connect
+<br/>
 
-<div align="center">
-
-<a href="https://github.com/codewithyuvi06"><img src="https://img.shields.io/badge/GitHub-12161F?style=for-the-badge&logo=github&logoColor=5EE6D0"/></a>
-<a href="https://www.linkedin.com/in/yubaraj-chanda-02571837b"><img src="https://img.shields.io/badge/LinkedIn-12161F?style=for-the-badge&logo=linkedin&logoColor=A892FF"/></a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithyuvi06&theme=react-dark&bg_color=050505&color=00E5FF&line=B91C1C&point=D4AF37&hide_border=true" width="100%"/>
 
 </div>
 
 <br/>
 
 <div align="center">
-<sub>Code is a conversation with the future — I try to leave it clearer than I found it.</sub>
+
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:D4AF37,100:B91C1C&height=3&width=100%)
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,100:0A0E14&height=100&section=footer"/>
+## `[ OPEN CHANNEL // CONTACT ]`
+
+<div align="center">
+
+<a href="https://github.com/codewithyuvi06"><img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+<a href="https://www.linkedin.com/in/yubaraj-chanda-02571837b"><img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=D4AF37" /></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-050505?style=for-the-badge&logo=gmail&logoColor=B91C1C" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![divider](https://capsule-render.vercel.app/api?type=rect&color=0:B91C1C,50:D4AF37,100:00E5FF&height=3&width=100%)
+
+</div>
+
+<div align="center">
+
+### `>_ "The suit is just a shell. The engineering underneath is what keeps it flying."`
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:B91C1C,100:050505&height=120&section=footer" width="100%"/>
+
+</div>
